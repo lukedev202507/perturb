@@ -8,3 +8,9 @@ logs/
 scripts/miner.env
 scripts/validator.env
 
+# Generated/runtime artifacts and local agent state
+STATUS.md
+samples/
+.claude/
+*.swp
+
